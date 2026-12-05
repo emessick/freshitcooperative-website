@@ -1,0 +1,45 @@
+{
+  "name": "Fresh IT Cooperative",
+  "domain": "freshitcooperative.com",
+  "theme": "theme-fic",
+  "theme_color": "#f3f5ef",
+  "description": "Fresh IT Cooperative runs IT, help desk, point of sale, payments and Restaurant365 for restaurant groups, and builds the FITC.CLOUD software that ties them together.",
+  "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap",
+  "brand_html": "<img src=\"/assets/img/mark.png\" alt=\"\" width=\"38\" height=\"38\"><span>Fresh IT Cooperative</span>",
+  "nav": [
+    {"key": "vit", "href": "/virtual-it.html", "label": "Virtual IT"},
+    {"key": "support", "href": "/fresh-support.html", "label": "Fresh Support"},
+    {"key": "pos", "href": "/pos-systems.html", "label": "POS Systems"},
+    {"key": "payments", "href": "/payment-processing.html", "label": "Payments"},
+    {"key": "r365", "href": "/restaurant365.html", "label": "Restaurant365"},
+    {"key": "about", "href": "/about.html", "label": "About"}
+  ],
+  "cta": {"href": "/contact.html", "label": "Talk to us"},
+  "footer": {
+    "blurb": "Technology, support and software for restaurant groups. Restaurants are the only business we serve.",
+    "legal": "Fresh IT Cooperative LLC. Fresh Support is provided by Fresh Support LLC.",
+    "address": "5361 Highway 280, Suite 107A, Hoover, AL 35242",
+    "columns": [
+      {"title": "Services", "links": [
+        {"href": "/virtual-it.html", "label": "Virtual IT"},
+        {"href": "/fresh-support.html", "label": "Fresh Support"},
+        {"href": "/pos-systems.html", "label": "POS Systems"},
+        {"href": "/payment-processing.html", "label": "Payment Processing"},
+        {"href": "/restaurant365.html", "label": "Restaurant365"}
+      ]},
+      {"title": "Software", "links": [
+        {"href": "https://fitc.cloud/", "label": "FITC.CLOUD"},
+        {"href": "https://fitc.cloud/rms.html", "label": "RMS"},
+        {"href": "https://fitc.cloud/recipes.html", "label": "Digital Recipes"},
+        {"href": "https://fitc.cloud/prep-sheets.html", "label": "Prep Sheets"},
+        {"href": "https://fitc.cloud/togo.html", "label": "Togo & Catering"}
+      ]},
+      {"title": "Company", "links": [
+        {"href": "/about.html", "label": "About"},
+        {"href": "/contact.html", "label": "Contact"},
+        {"href": "/privacy.html", "label": "Privacy"},
+        {"href": "/terms.html", "label": "Terms"}
+      ]}
+    ]
+  }
+}
